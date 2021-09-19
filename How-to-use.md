@@ -1,4 +1,4 @@
-ogin-System-For-Mybb
+Login-System-For-Mybb
 By: Arminius
 
 -------------------------- Donate ---------------------------------
